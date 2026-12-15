@@ -1,6 +1,6 @@
 # Windfall Anti-Cheat Monitor Report
 
-**Generated:** 2026-12-14 11:26:45 UTC
+**Generated:** 2026-12-15 17:30:11 UTC
 
 ---
 
@@ -331,11 +331,13 @@
 
 ### Arrow
 
-**Missing from Windfall (6 checks):**
+**Missing from Windfall (7 checks):**
 
 - `packet` **VehicleSupport** → `windfall.packet.vehicle support`
   - Source: `src/main/java/me/arrow/checks/impl/misc/vehicle/VehicleSupport.java`
   - `sinceIceTicks = 1000`
+- `packet` **InteractE** → `windfall.packet.interact e`
+  - Source: `src/main/java/me/arrow/checks/impl/misc/interact/InteractE.java`
 - `movement` **FastBreakTracker** → `windfall.movement.fast break tracker`
   - Source: `src/main/java/me/arrow/checks/impl/misc/interact/FastBreakTracker.java`
   - `packetTime = System.nanoTime()`
@@ -424,7 +426,7 @@
 ## Summary
 
 - Windfall has **60 checks**
-- Found **31 new checks** across competitors that Windfall doesn't have
+- Found **32 new checks** across competitors that Windfall doesn't have
 
 ## Recommendations
 

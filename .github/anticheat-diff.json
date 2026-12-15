@@ -590,6 +590,20 @@
         "methods": []
       },
       {
+        "name": "interact e",
+        "raw_name": "InteractE",
+        "category": "packet",
+        "stable_key": "windfall.packet.interact e",
+        "file_path": "src/main/java/me/arrow/checks/impl/misc/interact/InteractE.java",
+        "constants": {},
+        "methods": [
+          "handle",
+          "isAir",
+          "isKnownAir",
+          "handle"
+        ]
+      },
+      {
         "name": "fast break tracker",
         "raw_name": "FastBreakTracker",
         "category": "movement",
