@@ -1,6 +1,6 @@
 # Windfall Anti-Cheat Monitor Report
 
-**Generated:** 2026-12-15 17:30:11 UTC
+**Generated:** 2026-12-16 10:30:44 UTC
 
 ---
 
@@ -329,104 +329,12 @@
 - `FastBreakA` → `Fast Break A`
 - `PhaseA` → `Phase A`
 
-### Arrow
-
-**Missing from Windfall (7 checks):**
-
-- `packet` **VehicleSupport** → `windfall.packet.vehicle support`
-  - Source: `src/main/java/me/arrow/checks/impl/misc/vehicle/VehicleSupport.java`
-  - `sinceIceTicks = 1000`
-- `packet` **InteractE** → `windfall.packet.interact e`
-  - Source: `src/main/java/me/arrow/checks/impl/misc/interact/InteractE.java`
-- `movement` **FastBreakTracker** → `windfall.movement.fast break tracker`
-  - Source: `src/main/java/me/arrow/checks/impl/misc/interact/FastBreakTracker.java`
-  - `packetTime = System.nanoTime()`
-  - `packetWorldName = worldName`
-- `movement` **Movement** → `windfall.movement.movement`
-  - Source: `src/main/java/me/arrow/checks/impl/simulation/Movement.java`
-- `combat` **AimH2** → `windfall.combat.aim h2`
-  - Source: `src/main/java/me/arrow/checks/impl/combat/aimassist/AimH2.java`
-- `combat` **LinearRegression** → `windfall.combat.linear regression`
-  - Source: `src/main/java/me/arrow/checks/impl/combat/aimassist/aimassistUtil/LinearRegression.java`
-  - `n = x.length`
-  - `xbar = sumx / n`
-  - `ybar = sumy / n`
-- `packet` **Suspicion** → `windfall.packet.suspicion`
-  - Source: `src/main/java/me/arrow/checks/impl/suspicion/Suspicion.java`
-  - `WINDOW_SIZE = 30`
-  - `EVAL_INTERVAL = 10`
-  - `NUM_FEATURES = 15`
-
-**Matched with existing Windfall checks:**
-
-- `TimerB` → `Timer A`
-- `TimerA` → `Timer A`
-- `TimerC` → `Timer A`
-- `ExploitB` → `Exploit A`
-- `ExploitA` → `Exploit A`
-- `VehicleC` → `Vehicle A`
-- `VehicleA` → `Vehicle A`
-- `VehicleB` → `Vehicle A`
-- `FastBreakB` → `Fast Break A`
-- `FastBreakA` → `Fast Break A`
-- `InteractD` → `Reach A`
-- `InteractA` → `Multi Interact A`
-- `InteractC` → `Multi Interact A`
-- `ScaffoldC` → `Scaffold A`
-- `ScaffoldD` → `Scaffold A`
-- `ScaffoldB` → `Scaffold A`
-- `ScaffoldA` → `Scaffold A`
-- `InventoryA` → `Inventory A`
-- `MotionB` → `Motion A`
-- `MotionE` → `Motion A`
-- `MotionA` → `Motion A`
-- `MotionD` → `Motion A`
-- `OmniSprintA` → `Sprint A`
-- `SpeedB` → `Speed A`
-- `SpeedA` → `Speed A`
-- `GroundC` → `Ground Spoof A`
-- `GroundA` → `Ground Spoof A`
-- `GroundB` → `Ground Spoof A`
-- `GravityB` → `Gravity`
-- `FlyA` → `Fly A`
-- `GravityD` → `Gravity`
-- `FlyB` → `Fly A`
-- `GravityA` → `Gravity`
-- `ElytraA` → `Elytra A`
-- `ElytraB` → `Elytra A`
-- `GravityC` → `Gravity`
-- `IllegalMoveB` → `Phase A`
-- `IllegalMoveC` → `Illegal Move`
-- `BackTrackB` → `Backtrack A`
-- `BackTrackA` → `Backtrack A`
-- `AimF` → `Aim A`
-- `AimC` → `Aim A`
-- `AimA` → `Aim A`
-- `AimB` → `Aim A`
-- `AimE` → `Aim A`
-- `AimH` → `Aim A`
-- `AimG` → `Aim A`
-- `AimD` → `Aim A`
-- `VelocityB` → `Velocity A`
-- `VelocityA` → `Velocity A`
-- `ReachA` → `Reach A`
-- `HitboxA` → `Hitboxes A`
-- `KillauraA` → `Kill Aura A`
-- `AutoClickerH` → `Autoclicker A`
-- `AutoClickerG` → `Autoclicker A`
-- `AutoClickerD` → `Autoclicker A`
-- `AutoClickerC` → `Autoclicker A`
-- `MacroA` → `Macro A`
-- `MacroB` → `Macro A`
-- `AutoClickerB` → `Autoclicker A`
-- `AutoClickerF` → `Autoclicker A`
-
 ---
 
 ## Summary
 
 - Windfall has **60 checks**
-- Found **32 new checks** across competitors that Windfall doesn't have
+- Found **25 new checks** across competitors that Windfall doesn't have
 
 ## Recommendations
 
